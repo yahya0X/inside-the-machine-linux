@@ -4,9 +4,21 @@ A game to learn Linux administration, for beginners. You type real commands in a
 
 It is one HTML file. It works offline, with nothing to install.
 
+![Level 4: the kill command removes a process from the figure of running programs](screenshots/processes.png)
+
 ## Play
 
 Download `index.html` and open it in your browser.
+
+## Screenshots
+
+**Accounts and file rights:** `chmod +x` changes the rights of a file, and the figure shows it.
+
+![Level 1: the accounts of the computer and the rights of each file](screenshots/accounts.png)
+
+**Network:** a firewall rule blocks port 23.
+
+![Level 6: port 23 is blocked by the firewall, the other ports stay open](screenshots/network.png)
 
 ## Levels
 
